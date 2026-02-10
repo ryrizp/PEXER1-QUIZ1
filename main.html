@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f7dce8, #f4c2d7, #f0aecb);
+    color: #444;
+    line-height: 1.6;
+    padding: 20px;
+    max-width: 1200px;  
+    margin: 0 auto;
+}
+
+header {
+    background: linear-gradient(135deg, #f4aacb 0%, #8f8f8f 100%);
+    color: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(200, 150, 170, 0.3);
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #f6cadd;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(200, 150, 170, 0.35);
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+/* GRID LAYOUT */
+.container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+/* Separate stacked containers */
+.main-column, .sidebar-column {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.main-content, .sidebar-content {
+    background: rgba(255, 255, 255, 0.55);
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    border: 1px solid rgba(230, 200, 215, 0.4);
+    backdrop-filter: blur(8px);
+}
+
+h2 {
+    color: #d86fa7;
+    margin-bottom: 15px;
+}
+
+.skills-list {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.skills-list li { 
+    background: none;
+    border: none;
+    margin-bottom: 8px; 
+    padding: 0; 
+    color: #444;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.contact-info i {
+    width: 24px;
+    margin-right: 10px;
+    color: #ff1a1a;
+}
+
+.contact-info a {
+    color: #ff4d4d;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+#experience {
+    width: 100%;              
+    max-width: 1200px;        
+    margin: 30px auto 0 auto; 
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.65);
+    border-radius: 14px;
+    text-align: center;       
+}
+
+#experience article {
+    display: inline-block;
+    max-width: 800px;
+    text-align: left;        
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+    #experience {
+        width: 100%;
+        padding: 20px;
+    }
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    color: #999;
+    border-top: 1px solid #330000;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="carryl.jpeg" class="profile-img">
+    <h1>Carryl Mariz M. Patawaran</h1>
+    <p class="tagline">2nd Year Information Technology Student</p>
+</header>
+
+<div class="container">
+
+<main class="main-column">
+
+    <div class="main-content">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I'm Carryl Mariz M. Patawaran, a 2nd-year BSIT student at National Teachers College (NTC). I'm passionate about coding and web design, creating websites and digital solutions that are both functional and visually engaging.</p>
+            <p>My journey began when I saw my older cousins working on web development projects and since then, I've been interested to learn programming, design user-friendly interfaces, and build websites that make an impact. Unlike other IT-related work, web design allows me to freely express myself and show the colorful, creative side of who I am and turning ideas into vibrant, interactive digital experiences.</p>
+        </section>
+    </div>
+
+    <div class="main-content">
+        <section id="education">
+            <h2>Educational Background</h2>
+
+            <article>
+                <h3>Bachelor of Science in Information Technology</h3>
+                <p><strong>National Teachers College</strong> | 2024 – Present</p>
+            </article>
+
+            <article>
+                <h3>Senior High School – ICT (Programming)</h3>
+                <p><strong>Jose Abad Santos High School</strong> | 2022 – 2024</p>
+            </article>
+
+            <article>
+                <h3>Junior High School</h3>
+                <p><strong>Jose Abad Santos High School</strong> | 2019 – 2022</p>
+            </article>
+        </section>
+    </div>
+
+</main>
+
+<aside class="sidebar-column">
+
+    <!-- SKILLS BOX -->
+    <div class="sidebar-content">
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li>Graphic Design & Visual Arts</li>
+                <li>Basic Web & Application Development</li>
+                <li>Basic IT & Technical Support</li>
+                <li>Leadership & Organizational Skills</li>
+            </ul>
+        </section>
+    </div>
+
+    <div class="sidebar-content">
+        <section id="contact" class="contact-info">
+            <h2>Contact</h2>
+            <p><i>✉︎</i> carrylmarizpatawaran@gmail.com</p>
+            <p><i>𝐟</i> <a href="https://www.facebook.com/carrylpatawaran" target="_blank">Facebook Profile</a></p>
+           <p><i>🤖</i> <a href="https://www.facebook.com/carrylpatawaran" target="_blank">GitHub Profile</a></p>
+            <p><i>☏</i> +63 995 264 6158</p>
+            <p><i>📍</i> Binondo, Manila, Philippines</p>
+        </section>
+    </div>
+
+</aside>
+
+</div>
+
+<div class="main-content" id="experience">
+    <h2>Experience</h2>
+
+    <article>
+        <h3>NC III (Visual Graphic Design)</h3>
+        <p><strong>TESDA</strong> | 2024 – Present</p>
+        <p>Designs visually appealing graphics for digital and print media, including product packaging, store layouts, and promotional materials.</p>
+       <h3>JASHS ICT Club</h3>
+       <p><strong>Jose Abad Santos ICT Club Officer</strong> | 2022 – 2024</p>
+       <p>Supported students’ laboratory projects, provided free laptop cleanup for co-students, JASHS alumni, teachers, and school staff. Maintained the computer lab, troubleshooting and resolving technical issues, and ensured smooth operation of Labaratory or any computer related concerns.</p>
+      <h3>Website Designer</h3>
+       <p><strong>JASHS Senior High School Portal Enrollment</strong> | 2022 – 2024</p>
+       <p>Part of designing and developing the school portal (not yet released), focusing on layout, user interface (UI), and user experience (UX) improvements.</p>
+    </article>
+</div>
+
+<footer>
+    <p>© 2026 Carryl All rights reserved.</p>
+    <p>This page was built with HTML5 and CSS3.</p>
+</footer>
+
+</body>
+</html>
